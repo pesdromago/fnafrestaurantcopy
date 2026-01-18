@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fnaf website</title>
+    <style>
+        body {
+            overflow: hidden;
+
+        }
+        #freddyposter {
+            height: 100%;
+            width: 100%;
+            overflow: hidden;
+            position: absolute;
+        }
+        #opcoes {
+            position: absolute;
+            width: 100%;
+            height: 10%;
+        }
+        #funcionarios {
+            position: absolute;
+            border-radius: 50px;
+            background-image: linear-gradient(to left, yellow, blue,brown, red);
+            margin-top: 20px;
+            width: 200px;
+            height: 30px;
+            color: white;
+            border: transparent;
+            margin-left: 30px;
+            font-family:cursive
+        }
+        #animatronicos {
+            position: absolute;
+            border-radius: 50px;
+            background-image: linear-gradient(to left, yellow, blue,brown, red);
+            margin-top: 20px;
+            width: 200px;
+            height: 30px;
+            color: white;
+            border: transparent;
+            margin-left: 300px;
+            font-family:cursive
+        }
+         #pedido {
+            position: absolute;
+            border-radius: 50px;
+            background-image: linear-gradient(to left, yellow, blue,brown, red);
+            margin-top: 20px;
+            width: 200px;
+            height: 30px;
+            color: white;
+            border: transparent;
+            margin-left: 600px;
+            font-family:cursive
+        }
+    #info {
+        position: absolute;
+            border-radius: 50px;
+            background-image: linear-gradient(to left, yellow, blue,brown, red);
+            margin-top: 20px;
+            width: 200px;
+            height: 30px;
+            color: white;
+            border: transparent;
+            margin-left: 900px;
+            font-family:cursive
+    }
+    #posterdois {
+        position: absolute;
+        height: 60px;
+        margin-left: 1150px;
+    }
+    #funcionarios:hover {
+   transform: scale(1.1);
+   transition: 0.2s ease-in-out;
+    }
+    #animatronicos:hover {
+   transform: scale(1.1);
+   transition: 0.2s ease-in-out;
+    }
+    #info:hover {
+   transform: scale(1.1);
+   transition: 0.2s ease-in-out;
+    }
+    #pedido:hover {
+   transform: scale(1.1);
+   transition: 0.2s ease-in-out;
+    }
+    #bordao {
+        position: absolute;
+        margin-top: 200px;
+        margin-left: 30px;
+        border-radius: 50px;
+        height: 50px;
+        font-size: 30px;
+        background-image: url("images.png");
+        border: transparent;
+        font-family: fantasy;
+    }
+    #texto {
+        position: absolute;
+        margin-top: 300px;
+        margin-left: 30px;
+        font-size: 30px;
+        border: transparent;
+        border-radius: 10px;
+        background-color: white;
+        font-size: 15px;
+    }
+    </style>
+</head>
+<body>
+    <img id="freddyposter" src="ig4w8tavzmyb1.jpg">
+    <div id="divum">
+<img id="opcoes" src="istockphoto-2178676618-612x612.jpg" alt="">
+<button onclick="funcionarios()" id="funcionarios">FUNCIONÁRIOS</button>
+<button id="animatronicos">ANIMATRÔNICOS</button>
+<button id="pedido">RESERVE SEU PEDIDO</button>
+<button id="info">SOBRE NÓS</button>
+<img onclick="boing()" id="posterdois" src="81vYd-U1aeL.jpg">
+<audio id="boink" src="meme-effect-sound.mp3"></audio>
+    </div>
+    <button id="bordao">Freddy Fazbear’s Pizza</button>
+    <h1 id="texto">Diversão, Sabor e Magia <br> <br> para Toda a Família! <br> <br> Bem-vindo ao Freddy Fazbear’s Pizza,<br> <br> o lugar onde a alegria nunca dorme! <br> <br>Nosso restaurante é o destino perfeito para famílias <br> <br> que buscam boa comida, entretenimento inesquecível <br> <br> e um ambiente cheio de personalidade. <br> <br>Aqui, cada visita se transforma em uma <br> <br> experiência única!</h1>
+    <script>
+        var bordao = document.getElementById("bordao")
+        var index = 0
+          var poster = document.getElementById("freddyposter");
+        var allphotos = [
+            "fnaf-daycare-background-ttjwy08r3z42fuzf.jpg", "FNAF-Background-Desktop.jpg", "maxresdefault.jpg", "ig4w8tavzmyb1.jpg"
+        ];
+        setInterval(() => {
+            poster.src = allphotos[index]
+            index++
+            if (index > 3) {
+                index = 0
+            }
+        }, 5000);
+    function boing() {
+    var freddysom = document.getElementById("boink")
+    freddysom.play()
+    }
+    setInterval(() => {
+        bordao.style.color = "pink"
+    }, 1000);
+    setInterval(() => {
+        bordao.style.color = "brown"
+    }, 2000);
+    setInterval(() => {
+        bordao.style.color = "red"
+    }, 3000);
+    function funcionarios() {
+        window.location.href = "funcionarioos.html"
+    }
+    </script>
+</body>
+</html>

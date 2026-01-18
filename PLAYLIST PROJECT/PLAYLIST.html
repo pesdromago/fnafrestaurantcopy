@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #imagem {
+          height: 400px;  
+        }
+        div {
+            margin-left: 450px;
+            margin-top: 100px;
+            gap: 100px;
+            
+        }
+        #botaoum {
+            position: absolute;
+            margin-left: -220px;
+            margin-top: 350px;
+        }
+        #continuar {
+            position: absolute;
+            margin-left: -165px;
+            margin-top: 350px;
+        }
+        #voltar {
+           position: absolute;
+            margin-left: -250px;
+            margin-top: 350px; 
+        }
+        button {
+            background: transparent;
+            color: white;
+            border-radius: 50px;
+        }
+    </style>
+</head>
+<body><div>
+<img id="imagem" src="tumblr_mv3dtyVoAn1sm0jo0o1_500.gif">
+<audio id="tralalero" src="tralalero-tralala-funk.mp3"></audio>
+<audio id="coitadodotutu" src="mega 3 mixed (mp3cut.net).mp3"></audio>
+<button onclick="musica()" id="botaoum">PLAY</button>
+<button onclick="next()" id="continuar">></button>
+<button id="voltar"><</button>
+<audio id="coitadodotatu" src="mega 3 mixed (mp3cut.net).mp3"></audio>
+</div>
+    <script>
+var tralalero = document.getElementById("tralalero")
+        var index = 0
+        var variaveis = ["tralalero","tatu", "gozo"]
+  var botao = document.getElementById("botao")
+  function next() {
+   index++
+   var musicatual = variaveis[index]
+  }
+  function musica() {
+    if (variaveis[index] === "tralalero") {
+    tralalero.play()
+    }
+     if (variaveis[index] === "tatu") {
+        coitadodotatu.play()
+        tralalero.pause()
+        audio.currentTime = 0
+    }
+     if (variaveis[index] === "gozo") {
+        coitadodotatu.pause()
+        audio.currentTime = 0
+        tralalero.pause()
+        audio.currentTime = 0
+    }
+  }
+    </script>
+</body>
+</html>
